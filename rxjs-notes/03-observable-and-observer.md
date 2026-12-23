@@ -1,7 +1,5 @@
 # 03. Observable and Observer
 
-> ⏱️ Video timestamp: [7:32](https://www.youtube.com/watch?v=yJdh1_FbtjU&t=452s)
-
 ## The core pattern
 
 ```
@@ -51,7 +49,7 @@ numbers$.subscribe({
 
 ## 🧑‍🏫 Senior engineer notes
 
-- ❗ **Correction / nuance:** the video describes the observable as something that "has data inside" and notifies subscribers "when it gets new data". That describes a **Subject** (a hot, shared source). A plain `Observable` is closer to a **function**: it does nothing until you subscribe, and **each subscriber gets its own independent execution**. Example: two subscribers to `http.get(...)` cause **two** HTTP requests. Remember this; it explains `shareReplay` in [section 17](17-sharing-and-subjects.md).
+- ❗ **Common misconception:** an observable is often described as something that "has data inside" and notifies subscribers "when it gets new data". That describes a **Subject** (a hot, shared source). A plain `Observable` is closer to a **function**: it does nothing until you subscribe, and **each subscriber gets its own independent execution**. Example: two subscribers to `http.get(...)` cause **two** HTTP requests. Remember this; it explains `shareReplay` in [section 17](17-sharing-and-subjects.md).
 - Mental model that works in interviews: *Promise = one future value, eager. Observable = zero to many values over time, lazy, cancellable.*
 
 ---

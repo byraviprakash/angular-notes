@@ -1,15 +1,11 @@
 # 59. Call Delete API in Angular 22
 
-> ⏱️ Video timestamp: [9:43:20](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=35000s)
-
 ## Delete a user (DELETE)
 
 - Service: ``deleteUser(id: number) { return this.http.delete(`${this.url}/${id}`) }``.
 - In the list, a **Delete** button calls `deleteUser(user.id)`; after success, reload the list with `getUser()`.
 
 ### 💻 Code: Delete user
-
-_Source: [branch `delete-api`](https://github.com/anil-sidhu/angular-21/tree/delete-api) of the course repo._
 
 **`src/app/components/user-list/user-list.css`**
 

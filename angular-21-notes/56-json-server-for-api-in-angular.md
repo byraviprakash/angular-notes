@@ -1,7 +1,5 @@
 # 56. JSON Server for API in Angular
 
-> ⏱️ Video timestamp: [9:08:30](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=32910s)
-
 ## Fake REST API with json-server
 
 [json-server](https://github.com/typicode/json-server) creates a full REST API from a JSON file. Good for learning and prototyping.
@@ -21,12 +19,12 @@ It runs at <http://localhost:3000>, and every top-level key becomes an endpoint:
 | PUT / PATCH | `/users/1` | update |
 | DELETE | `/users/1` | delete |
 
-> ⚠️ **Reconstructed file**: `db.json` is not in the course repo. This sample matches the `users` interface (`id, name, age, email`) used in the next lessons.
+Sample `db.json`, matching the `users` interface (`id, name, age, email`) used in the next sections:
 
 ```json
 {
   "users": [
-    { "id": "1", "name": "Anil", "age": 29, "email": "anil@test.com" },
+    { "id": "1", "name": "John", "age": 29, "email": "john@test.com" },
     { "id": "2", "name": "Sam", "age": 25, "email": "sam@test.com" },
     { "id": "3", "name": "Peter", "age": 40, "email": "peter@test.com" }
   ]

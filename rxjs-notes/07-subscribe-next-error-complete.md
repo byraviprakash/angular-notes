@@ -1,13 +1,11 @@
 # 07. Subscribe with `next`, `error` and `complete`
 
-> ⏱️ Video timestamp: [25:21](https://www.youtube.com/watch?v=yJdh1_FbtjU&t=1521s)
-
 ## Two ways to subscribe
 
 1. **Callback form** (happy path only): `stream$.subscribe(value => ...)`
 2. **Observer object** (full form): `stream$.subscribe({ next, error, complete })`
 
-### 💻 Code: full observer object (⚠️ reconstructed from the video)
+### 💻 Code: full observer object
 
 ```ts
 import { from } from 'rxjs';
@@ -32,7 +30,7 @@ message$.subscribe({
 
 ## 🧑‍🏫 Senior engineer notes
 
-- ❗ **Correction (why `complete` didn't log):** the video says complete didn't fire because "by default our stream is never complete". That's not the reason. In the demo the promise was **rejected**, and a stream ends with **either** `error` **or** `complete`, never both. If you switch back to `resolve`, `from(promise)` emits the value **and completes**, so `completed` is logged. Many sources complete on their own: `of`, `from(array)`, `from(promise)`, `HttpClient` requests, `take(n)`, `timer(ms)`. Sources that never complete by themselves: `fromEvent`, `interval`, `Subject`/`BehaviorSubject` (until you call `complete()`), router events, form `valueChanges`.
+- ❗ **Why `complete` didn't log:** it's easy to think that streams "never complete by default". That's not the reason. In the example the promise was **rejected**, and a stream ends with **either** `error` **or** `complete`, never both. If you switch back to `resolve`, `from(promise)` emits the value **and completes**, so `completed` is logged. Many sources complete on their own: `of`, `from(array)`, `from(promise)`, `HttpClient` requests, `take(n)`, `timer(ms)`. Sources that never complete by themselves: `fromEvent`, `interval`, `Subject`/`BehaviorSubject` (until you call `complete()`), router events, form `valueChanges`.
 - In the `error` callback the parameter type is `any` (in practice treat it as `unknown`). Narrow it before use, e.g. `err instanceof HttpErrorResponse`.
 - Passing three positional callbacks, `subscribe(next, error, complete)`, is **deprecated** in RxJS 7. Use the object form when you need more than `next`.
 - If you don't provide an `error` handler and the stream errors, RxJS rethrows it asynchronously as an unhandled error. In Angular that reaches the `ErrorHandler`. For user-facing calls always handle errors, either in `subscribe({ error })` or in the pipe with `catchError` ([section 14](14-error-handling.md)).

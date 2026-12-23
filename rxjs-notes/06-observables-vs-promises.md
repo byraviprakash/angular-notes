@@ -1,12 +1,10 @@
 # 06. Observables vs Promises
 
-> ⏱️ Video timestamp: [20:38](https://www.youtube.com/watch?v=yJdh1_FbtjU&t=1238s)
-
 ## The "just convert it to a promise" trap
 
 Beginners often avoid learning RxJS by converting everything to a promise:
 
-### 💻 Code: what the video shows (don't do this by default)
+### 💻 Code: converting to a promise (don't do this by default)
 
 ```ts
 import { firstValueFrom } from 'rxjs';
@@ -34,8 +32,8 @@ firstValueFrom(users$).then((users) => console.log(users));
 
 ## 🧑‍🏫 Senior engineer notes
 
-- ❗ **Correction (`toPromise` replacement):** `toPromise()` resolved with the **last** value when the stream completed. Its exact equivalent is **`lastValueFrom()`**, not `firstValueFrom()`. Use `firstValueFrom` when you want the first value (and don't want to wait for completion, e.g. a store selector). For `HttpClient`, both give the same result because it emits once and completes.
-- ❗ **Correction ("never use promises in Angular"):** the video calls promises in Angular an anti-pattern. That's too strong. Angular itself uses promises (`router.navigate()` returns `Promise<boolean>`), and `await firstValueFrom(http.get(...))` is perfectly fine in one-shot code such as a submit handler, a guard, or an `APP_INITIALIZER`-style setup. The real anti-pattern is converting **multi-value** streams (events, state, websockets) to promises, or using promises when you need cancellation.
+- ❗ **`toPromise` replacement:** `toPromise()` resolved with the **last** value when the stream completed. Its exact equivalent is **`lastValueFrom()`**, not `firstValueFrom()`. Use `firstValueFrom` when you want the first value (and don't want to wait for completion, e.g. a store selector). For `HttpClient`, both give the same result because it emits once and completes.
+- ❗ **Misconception ("never use promises in Angular"):** promises in Angular are sometimes called an anti-pattern. That's too strong. Angular itself uses promises (`router.navigate()` returns `Promise<boolean>`), and `await firstValueFrom(http.get(...))` is perfectly fine in one-shot code such as a submit handler, a guard, or an `APP_INITIALIZER`-style setup. The real anti-pattern is converting **multi-value** streams (events, state, websockets) to promises, or using promises when you need cancellation.
 - `firstValueFrom` / `lastValueFrom` reject with `EmptyError` if the stream completes without emitting. Pass `{ defaultValue: x }` if that's possible.
 
 ### 💻 Code: where a promise is a reasonable choice

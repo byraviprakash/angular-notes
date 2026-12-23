@@ -1,7 +1,5 @@
 # 46. Reactive Forms in Angular
 
-> ⏱️ Video timestamp: [7:22:12](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=26532s)
-
 ## FormControl
 
 - Import `ReactiveFormsModule`.
@@ -9,8 +7,6 @@
 - Read: `this.email.value`. Write: `this.email.setValue("")`.
 
 ### 💻 Code: FormControl
-
-_Source: [branch `reactive-forms`](https://github.com/anil-sidhu/angular-21/tree/reactive-forms) of the course repo._
 
 **`src/app/app.html`**
 
@@ -67,8 +63,6 @@ reset(){
 - `loginForm.value` gives the whole object. `setValue({...})` needs **all** keys (use `patchValue` for some, or `reset()`).
 
 ### 💻 Code: FormGroup
-
-_Source: [branch `reactive-forms-group`](https://github.com/anil-sidhu/angular-21/tree/reactive-forms-group) of the course repo._
 
 **`src/app/app.html`**
 

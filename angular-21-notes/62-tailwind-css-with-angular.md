@@ -1,7 +1,5 @@
 # 62. Tailwind CSS with Angular
 
-> ⏱️ Video timestamp: [10:14:01](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=36841s)
-
 ## Setup (Tailwind v4)
 
 ```bash
@@ -17,8 +15,6 @@ npm install tailwindcss @tailwindcss/postcss postcss --force
 ### Setup
 
 ### 💻 Code: Tailwind setup
-
-_Source: [branch `tailwind-css-setup`](https://github.com/anil-sidhu/angular-21/tree/tailwind-css-setup) of the course repo._
 
 **`.postcssrc.json`**
 
@@ -100,8 +96,6 @@ _Source: [branch `tailwind-css-setup`](https://github.com/anil-sidhu/angular-21/
 ### Styling the CRUD app with Tailwind
 
 ### 💻 Code: User CRUD styled with Tailwind
-
-_Source: [branch `style-with-tailwind`](https://github.com/anil-sidhu/angular-21/tree/style-with-tailwind) of the course repo._
 
 **`src/app/components/add-user/add-user.html`**
 
@@ -193,7 +187,7 @@ _Source: [branch `style-with-tailwind`](https://github.com/anil-sidhu/angular-21
 
 
 - `npm install ... --force` is not needed normally. Only use `--force`/`--legacy-peer-deps` when you understand the peer-dependency conflict; it can install incompatible versions.
-- `tailwindcss`, `@tailwindcss/postcss` and `postcss` are build tools, so they belong in **`devDependencies`** (`npm i -D`). The repo put them in `dependencies`; it works, but it's not clean.
+- `tailwindcss`, `@tailwindcss/postcss` and `postcss` are build tools, so they belong in **`devDependencies`** (`npm i -D`). The example puts them in `dependencies`; it works, but it's not clean.
 - Don't mix three styling systems (Tailwind + Material + custom CSS) without a plan. Pick one primary system.
 - With Tailwind, `<br><br>` for spacing is unnecessary; use margin utilities (`mb-4`).
 

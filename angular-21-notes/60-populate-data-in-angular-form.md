@@ -1,7 +1,5 @@
 # 60. Populate Data in Angular Form
 
-> ⏱️ Video timestamp: [9:51:36](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=35496s)
-
 ## Edit page: load one user into the form
 
 - Route with id: `{ path: "edit/:id", component: EditUser }`.
@@ -10,8 +8,6 @@
 - `EditUser.ngOnInit` reads the id from `snapshot.paramMap`, fetches the user and fills the controls with `setValue(...)` (age converted with `toString()`).
 
 ### 💻 Code: Edit page with pre-filled form
-
-_Source: [branch `user-detail-api`](https://github.com/anil-sidhu/angular-21/tree/user-detail-api) of the course repo._
 
 **`src/app/app.routes.ts`**
 
@@ -195,7 +191,7 @@ export class UserService {
 ## 🧑‍🏫 Senior engineer notes
 
 
-- ❗ The edit page's button still says **"Add User"** in this commit; it's renamed to "Update User" in the next lesson.
+- ❗ The edit page's button still says **"Add User"** here; it's renamed to "Update User" in the next section.
 - With a `FormGroup` you can fill all fields in one call: `this.form.patchValue(user)`.
 - The edit and add forms are nearly identical. In real projects, reuse **one form component** for both create and edit modes.
 

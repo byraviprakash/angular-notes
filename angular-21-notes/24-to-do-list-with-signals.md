@@ -1,7 +1,5 @@
 # 24. To-Do List with Signals
 
-> ⏱️ Video timestamp: [3:58:38](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=14318s)
-
 ## Mini project: To-Do list
 
 - `tasks` = signal array of `{id, title, completed}`.
@@ -11,8 +9,6 @@
 - `@for ... track task.id` with `@empty` for "No Task found".
 
 ### 💻 Code: To-Do list
-
-_Source: [branch `to-do-with-signals`](https://github.com/anil-sidhu/angular-21/tree/to-do-with-signals) of the course repo._
 
 **`src/app/app.css`**
 

@@ -1,7 +1,5 @@
 # 18. Style Options and Rules in Angular 22
 
-> ⏱️ Video timestamp: [2:48:31](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=10111s)
-
 ## Ways to add CSS in Angular
 
 1. **Component CSS file** – `styleUrl: './app.css'` (scoped to this component).
@@ -20,12 +18,10 @@
 
 ### 💻 Code: Style options
 
-_Source: [branch `style-rules-and-type`](https://github.com/anil-sidhu/angular-21/tree/style-rules-and-type) of the course repo._
-
 **`angular.json`**
 
 ```jsonc
-// angular.json (excerpt: projects > angular-21-tut > architect > build > options)
+// angular.json (excerpt: projects > angular-21-app > architect > build > options)
 "styles": [
               "src/styles.css","src/btns.css"
             ]
@@ -180,12 +176,10 @@ export class UserData {
 
 ### 💻 Code: Dynamic style
 
-_Source: [branch `conditional-rending, dynamic-style`](https://github.com/anil-sidhu/angular-21/tree/conditional-rending) of the course repo._
-
 **`angular.json`**
 
 ```jsonc
-// angular.json (excerpt: projects > angular-21-tut > architect > build > options)
+// angular.json (excerpt: projects > angular-21-app > architect > build > options)
 "styles": [
               "src/styles.css"
             ]

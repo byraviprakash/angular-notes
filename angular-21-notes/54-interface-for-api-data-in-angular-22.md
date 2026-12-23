@@ -1,7 +1,5 @@
 # 54. Interface for API Data in Angular 22
 
-> ⏱️ Video timestamp: [8:42:52](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=31372s)
-
 ## Typing the API response
 
 - Create an **interface** that matches the JSON (`Product`) and one for the wrapper (`productsAPIResponse { products: Product[] }`).
@@ -12,8 +10,6 @@
 > Tip: paste a sample JSON response into a "JSON to TypeScript" tool to generate interfaces quickly.
 
 ### 💻 Code: Product interfaces
-
-_Source: [commit `2733bab`](https://github.com/anil-sidhu/angular-21/commit/2733bab) of the course repo._
 
 **`src/app/app.ts`**
 
@@ -89,7 +85,7 @@ import { productsAPIResponse } from './productDatType';
   providedIn: 'root',
 })
 export class Products {
-  name:string="anil"
+  name:string="john"
   num:number=10
   apiURL="https://dummyjson.com/products"
   constructor(private http:HttpClient){
@@ -107,7 +103,7 @@ export class Products {
 
 - `HttpClient` generics are a **promise, not a check**: TypeScript trusts you that the server returns that shape. For untrusted APIs, validate at runtime (e.g. with `zod`).
 - Use `object` / `[]` types carefully: `dimensions: object` and `reviews: []` (an empty-tuple type!) are too loose/wrong. Define `Dimensions` and `Review` interfaces, and use `Review[]`.
-- Naming: interfaces/types in PascalCase (`ProductsApiResponse`, `User`). The repo's `productsAPIResponse` and `users` are lowercase.
+- Naming: interfaces/types in PascalCase (`ProductsApiResponse`, `User`). The example's `productsAPIResponse` and `users` are lowercase.
 
 ---
 [⬅️ Previous](53-call-api-in-angular.md) · [🏠 Index](README.md) · [Next ➡️](55-dynamic-routing-with-api.md)

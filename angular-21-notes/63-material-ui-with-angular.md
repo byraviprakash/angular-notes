@@ -1,7 +1,5 @@
 # 63. Material UI with Angular
 
-> ⏱️ Video timestamp: [10:30:58](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=37858s)
-
 ## Angular Material
 
 ```bash
@@ -14,11 +12,9 @@ ng add @angular/material
 - Button variants (Material 3): `matButton`, `matButton="elevated" | "outlined" | "filled" | "tonal"`, `matIconButton`, `matFab`, `matMiniFab`.
 - Copy examples from <https://material.angular.dev/components>.
 
-### Buttons and icons (repo branch is named `bootstrap`, but the content is Angular Material)
+### Buttons and icons
 
 ### 💻 Code: Material buttons and icons
-
-_Source: [branch `bootstrap`](https://github.com/anil-sidhu/angular-21/tree/bootstrap) of the course repo._
 
 **`package.json`**
 
@@ -226,12 +222,10 @@ body {
 
 ### 💻 Code: Material badge and card
 
-_Source: [branch `material-ui, production-build`](https://github.com/anil-sidhu/angular-21/tree/material-ui) of the course repo._
-
 **`angular.json`**
 
 ```jsonc
-// angular.json (excerpt: projects > angular-21-tut > architect > build > options)
+// angular.json (excerpt: projects > angular-21-app > architect > build > options)
 "styles": [
               "src/material-theme.scss",
               "src/styles.css"
@@ -381,8 +375,8 @@ body {
 ## 🧑‍🏫 Senior engineer notes
 
 
-- ❗ Naming: the video calls it "Material UI", but **Material UI (MUI) is a React library**. For Angular it's **Angular Material** (`@angular/material`).
-- `ng add @angular/material` is the recommended setup; it configures the theme file (`material-theme.scss`), fonts and icons for you, as seen in the repo.
+- ❗ Naming: it is often called "Material UI", but **Material UI (MUI) is a React library**. For Angular it's **Angular Material** (`@angular/material`).
+- `ng add @angular/material` is the recommended setup; it configures the theme file (`material-theme.scss`), fonts and icons for you.
 - Angular Material v19+ uses **Material 3** theming with `mat.theme(...)` and CSS variables (`--mat-sys-*`), which you can see in `material-theme.scss`.
 - `MatSlideToggleModule` is imported in the first example but not used. Remove unused imports.
 

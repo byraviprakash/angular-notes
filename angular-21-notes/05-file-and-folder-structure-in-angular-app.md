@@ -1,11 +1,9 @@
 # 05. File and Folder Structure in Angular App
 
-> ⏱️ Video timestamp: [34:15](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=2055s)
-
 ## Project structure (Angular 21, standalone)
 
 ```text
-angular-21-tut/
+angular-21-app/
 ├── .vscode/              # VS Code recommended extensions, debug & task config
 ├── node_modules/         # installed packages (never edit, never commit)
 ├── public/               # static assets copied as-is (favicon.ico, images…)
@@ -36,8 +34,6 @@ angular-21-tut/
 > Note: Since Angular 20 the CLI uses shorter file names: `app.ts` instead of `app.component.ts`, class `App` instead of `AppComponent`.
 
 ### 💻 Code: default generated files
-
-_Source: initial commit of the course repo (`angular-21-tut`)._
 
 **`src/index.html`**
 
@@ -97,7 +93,7 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('angular-21-tut');
+  protected readonly title = signal('angular-21-app');
 }
 ```
 
@@ -113,7 +109,7 @@ export const routes: Routes = [];
 
 ```json
 {
-  "name": "angular-21-tut",
+  "name": "angular-21-app",
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
@@ -148,7 +144,7 @@ export const routes: Routes = [];
 ## 🧑‍🏫 Senior engineer notes
 
 
-- Commit `package-lock.json` (the course repo does). It guarantees everyone installs the same versions. Never commit `node_modules/` or `dist/`.
+- Commit `package-lock.json`. It guarantees everyone installs the same versions. Never commit `node_modules/` or `dist/`.
 - Suggested structure as the app grows: `src/app/core/` (singletons: services, interceptors, guards), `src/app/shared/` (reusable UI, pipes, directives), `src/app/features/<feature>/` (pages + their components + routes). Organise by **feature**, not by file type.
 - `app.config.ts` is the place for app-wide providers (`provideRouter`, `provideHttpClient(withInterceptors(...))`, animations, etc.).
 

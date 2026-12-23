@@ -1,20 +1,16 @@
 # 41. Route Params in Angular Routing
 
-> ⏱️ Video timestamp: [6:31:58](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=23518s)
-
-## Route (path) parameters (`/about/anil/40`)
+## Route (path) parameters (`/about/john/40`)
 
 - Define with `:name`: `{ path: "about/:name/:age", component: About }`.
 - You can add several routes for optional parts (`about/:name`, `about`).
-- Link: `routerLink="/about/anil"` or `[routerLink]="['/about', userData().name, 40]"`.
+- Link: `routerLink="/about/john"` or `[routerLink]="['/about', userData().name, 40]"`.
 - Code: `this.route.navigate(['about', 'peter', '22'])`.
 - Read: `this.route.params.subscribe(params => params['name'])`.
 
 Route params are part of the path and are used to identify a resource (user id, product id).
 
 ### 💻 Code: Route params
-
-_Source: [branch `route-params`](https://github.com/anil-sidhu/angular-21/tree/route-params) of the course repo._
 
 **`src/app/app.routes.ts`**
 
@@ -78,7 +74,7 @@ this.age.set(params['age'])
 <h1>Home Page</h1>
 <a routerLink="/profile"
 [queryParams]="{id:userData().id,name:userData().name,age:userData().age}"
->Go To Anil's Profile</a>
+>Go To John's Profile</a>
 <br>
 <a routerLink="/profile"
 [queryParams]="{id:2,name:'sam',age:25}"
@@ -88,7 +84,7 @@ this.age.set(params['age'])
 
 <hr>
 
-<a routerLink="/about/anil">Go to About page</a>
+<a routerLink="/about/john">Go to About page</a>
 <br>
 <a [routerLink]="['/about',userData().name,40]">Go to About page</a>
 <button (click)="goToAbout()" >Go To About</button>
@@ -108,7 +104,7 @@ import { Router, RouterLink } from '@angular/router';
 })
 export class Home {
   constructor(public route:Router){}
-userData=signal({name:'sidhu',age:29,id:1})
+userData=signal({name:'doe',age:29,id:1})
 
 goToProfile(){
   this.route.navigate(['profile'],{

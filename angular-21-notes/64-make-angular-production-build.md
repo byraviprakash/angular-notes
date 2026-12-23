@@ -1,7 +1,5 @@
 # 64. Make Angular Production Build
 
-> ⏱️ Video timestamp: [10:38:29](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=38309s)
-
 ## Production build
 
 ```bash
@@ -10,10 +8,10 @@ ng build            # production is the default configuration
 npm run build
 ```
 
-- Output goes to **`dist/angular-21-tut/browser/`**: `index.html`, hashed `main-XXXX.js`, `styles-XXXX.css`, lazy chunks.
+- Output goes to **`dist/angular-21-app/browser/`**: `index.html`, hashed `main-XXXX.js`, `styles-XXXX.css`, lazy chunks.
 - Production build: minified, tree-shaken, **output hashing** (cache busting), no source maps.
 - **Budgets** in `angular.json` warn/fail when bundles get too big (`initial` 500kB warning / 1MB error by default).
-- Test the build locally with any static server, e.g. `npx serve dist/angular-21-tut/browser` (or `npx http-server`).
+- Test the build locally with any static server, e.g. `npx serve dist/angular-21-app/browser` (or `npx http-server`).
 - Development build: `ng build --configuration development`.
 
 ```json

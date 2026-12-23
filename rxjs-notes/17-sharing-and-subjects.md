@@ -1,6 +1,6 @@
 # 17. Sharing and Subjects: `shareReplay`, `Subject`, `BehaviorSubject`
 
-> 📚 Bonus section (not in the video). Commonly used RxJS in Angular 21, part 7 of 8.
+> 📚 Commonly used RxJS in Angular 21, part 7 of 8.
 
 ## Cold vs hot (why sharing exists)
 

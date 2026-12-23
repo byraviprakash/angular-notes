@@ -1,7 +1,5 @@
 # 29. Inline Component
 
-> ⏱️ Video timestamp: [4:39:55](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=16795s)
-
 ## Inline template and inline styles
 
 Generate with flags:
@@ -17,8 +15,6 @@ ng g c button-box --inline-style                      # only styles inline
 - A component can be used **inside a loop**: `@for (n of nums(); track n) { <app-search-box /> }` renders it 6 times.
 
 ### 💻 Code: Inline components (search-box, name-box, button-box)
-
-_Source: [branch `inline-component`](https://github.com/anil-sidhu/angular-21/tree/inline-component) of the course repo._
 
 **`src/app/app.html`**
 

@@ -1,12 +1,10 @@
 # 08. Custom Observables with `new Observable`
 
-> ⏱️ Video timestamp: [28:01](https://www.youtube.com/watch?v=yJdh1_FbtjU&t=1681s)
-
 ## How `of` and `from` work under the hood
 
 `new Observable(subscriber => { ... })` takes a function that runs **each time someone subscribes**. Inside it you push values with `subscriber.next()`, and finish with `subscriber.complete()` or `subscriber.error()`.
 
-### 💻 Code: manual emits and completion (⚠️ reconstructed from the video)
+### 💻 Code: manual emits and completion
 
 ```ts
 import { Observable } from 'rxjs';
@@ -53,7 +51,7 @@ const usersFrom$ = new Observable<User>((subscriber) => {
 
 ## 🧑‍🏫 Senior engineer notes
 
-- ❗ **Correction (missing teardown):** the video's custom observables don't return a cleanup function. That's fine for sync data, but any custom observable that starts something (a timer, a listener, a socket) **must return a teardown function**. RxJS calls it on `unsubscribe`, `complete` or `error`. Without it you leak.
+- ❗ **Missing teardown:** the custom observables above don't return a cleanup function. That's fine for sync data, but any custom observable that starts something (a timer, a listener, a socket) **must return a teardown function**. RxJS calls it on `unsubscribe`, `complete` or `error`. Without it you leak.
 
 ### 💻 Code: a correct custom observable with teardown
 
@@ -92,7 +90,7 @@ export function elementSize$(el: ElementRef<HTMLElement>) {
 }
 ```
 
-- ❗ **Correction (observer methods):** the video lists the observer's methods as next, error, complete *or unsubscribe*. The `Subscriber` you receive inside `new Observable` has `next`, `error`, `complete`, plus `closed` and `add()`. `unsubscribe()` is normally called on the **`Subscription`** returned by `subscribe()`, by the consumer, not by the producer.
+- ❗ **Observer methods:** `unsubscribe` is not one of the observer's methods. The `Subscriber` you receive inside `new Observable` has `next`, `error`, `complete`, plus `closed` and `add()`. `unsubscribe()` is normally called on the **`Subscription`** returned by `subscribe()`, by the consumer, not by the producer.
 - Before writing `new Observable`, check whether a creation function already exists: `timer`, `interval`, `fromEvent`, `defer`, `EMPTY`, `throwError(() => err)`. Custom observables are for wrapping non-RxJS APIs.
 
 ---

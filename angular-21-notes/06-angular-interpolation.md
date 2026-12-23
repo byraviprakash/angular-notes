@@ -1,7 +1,5 @@
 # 06. Angular Interpolation
 
-> ⏱️ Video timestamp: [52:25](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=3145s)
-
 ## What is interpolation?
 
 `{{ expression }}` puts the value of a TypeScript expression into the HTML as **text**.
@@ -18,8 +16,6 @@ You **can't** use statements like assignments (`=`), `new`, `++`, or multiple st
 Instead of `templateUrl`, you can write the HTML directly in the component with `template:` (see the commented line in the code below).
 
 ### 💻 Code: Interpolation examples
-
-_Source: [branch `Interpolation`](https://github.com/anil-sidhu/angular-21/tree/Interpolation) of the course repo._
 
 **`src/app/app.html`**
 
@@ -44,8 +40,8 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
- name="Anil sidhu"
- email="anil@test.com"
+ name="John doe"
+ email="john@test.com"
  getName(a:number,b:number){
   return a+b;
  }

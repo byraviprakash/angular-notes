@@ -1,7 +1,5 @@
 # 04. First Code or Hello World in Angular
 
-> ⏱️ Video timestamp: [24:15](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=1455s)
-
 ## Key points
 
 - The root component is **`App`** in `src/app/app.ts`. Its HTML is `src/app/app.html` and styles are `src/app/app.css`.
@@ -14,19 +12,15 @@
 
 ### 💻 Code: First change: replace default template
 
-_Source: [commit `55cae0e`](https://github.com/anil-sidhu/angular-21/commit/55cae0e) of the course repo._
-
 **`src/app/app.html`**
 
 ```html
-<h1>Anil sidhu</h1>  
+<h1>John doe</h1>  
 ```
 
 ### Step 2: show class data in the template
 
 ### 💻 Code: Hello Angular with component data
-
-_Source: [branch `hello-angular`](https://github.com/anil-sidhu/angular-21/tree/hello-angular) of the course repo._
 
 **`src/app/app.css`**
 
@@ -58,11 +52,11 @@ import { RouterOutlet } from '@angular/router';
 })
 export class App {
   protected readonly title = signal('Hello Angular');
-  name="Anil sidhu"
+  name="John doe"
   age=20
 
   updateName(){
-    this.name="Sidhu"
+    this.name="Doe"
   }
 }
 ```

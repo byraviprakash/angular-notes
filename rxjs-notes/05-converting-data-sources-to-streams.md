@@ -1,7 +1,5 @@
 # 05. Converting Data Sources to Streams
 
-> ⏱️ Video timestamp: [14:24](https://www.youtube.com/watch?v=yJdh1_FbtjU&t=864s)
-
 The goal: whatever the source (plain data, a promise, a DOM event), turn it into an observable so you can treat everything the same way.
 
 | Source | Function | Emits |
@@ -11,7 +9,7 @@ The goal: whatever the source (plain data, a promise, a DOM event), turn it into
 | A promise | `from(promise)` | the **resolved value** once, then completes (or errors on reject) |
 | DOM event | `fromEvent(target, 'click')` | every time the event fires; **never completes** |
 
-### 💻 Code: all three sources (⚠️ reconstructed from the video)
+### 💻 Code: all three sources
 
 ```ts
 import { Component } from '@angular/core';
@@ -23,7 +21,7 @@ interface User {
   age: number;
 }
 
-@Component({ selector: 'app-root', template: `<h1>RxJS course</h1>` })
+@Component({ selector: 'app-root', template: `<h1>RxJS app</h1>` })
 export class App {
   users: User[] = [
     { id: '1', name: 'John', age: 30 },
@@ -54,7 +52,7 @@ export class App {
 
 ### Why `from` and not `of` for promises
 
-`of(promise)` emits the **Promise object itself** (the video shows a `ZoneAwarePromise` in the console). `from(promise)` waits and emits the **resolved value**.
+`of(promise)` emits the **Promise object itself** (in zone.js apps the console shows a `ZoneAwarePromise`). `from(promise)` waits and emits the **resolved value**.
 
 ## 🧑‍🏫 Senior engineer notes
 

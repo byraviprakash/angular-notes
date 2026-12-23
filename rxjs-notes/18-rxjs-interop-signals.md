@@ -1,6 +1,6 @@
 # 18. RxJS ↔ Signals: `toSignal`, `toObservable`, `rxResource`
 
-> 📚 Bonus section (not in the video). Commonly used RxJS in Angular 21, part 8 of 8. All functions here come from `@angular/core/rxjs-interop`.
+> 📚 Commonly used RxJS in Angular 21, part 8 of 8. All functions here come from `@angular/core/rxjs-interop`.
 
 ## Who does what in Angular 21
 

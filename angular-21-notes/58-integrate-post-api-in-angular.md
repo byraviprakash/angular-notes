@@ -1,7 +1,5 @@
 # 58. Integrate POST API in Angular
 
-> ⏱️ Video timestamp: [9:29:06](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=34146s)
-
 ## Create a user (POST)
 
 - Service: `saveUser(data: users) { return this.http.post<users>(this.url, data) }`.
@@ -10,8 +8,6 @@
 - Routes: `""` → list, `"add"` → add form.
 
 ### 💻 Code: Add user with POST
-
-_Source: [branch `post-api`](https://github.com/anil-sidhu/angular-21/tree/post-api) of the course repo._
 
 **`src/app/app.html`**
 

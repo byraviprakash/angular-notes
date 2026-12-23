@@ -1,7 +1,5 @@
 # 03. Angular Setup in Windows OS
 
-> ⏱️ Video timestamp: [15:50](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=950s)
-
 ## Steps
 
 1. Download and install **Node.js LTS** (`.msi`) from <https://nodejs.org>. Keep the default options (it adds Node and npm to `PATH`).
@@ -30,8 +28,8 @@ Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
 5. Create and run the project:
 
 ```bash
-ng new angular-21-tut
-cd angular-21-tut
+ng new angular-21-app
+cd angular-21-app
 ng serve -o
 ```
 

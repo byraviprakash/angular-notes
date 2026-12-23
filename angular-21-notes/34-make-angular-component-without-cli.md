@@ -1,7 +1,5 @@
 # 34. Make Angular Component Without CLI
 
-> ⏱️ Video timestamp: [5:25:00](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=19500s)
-
 ## Create a component by hand
 
 1. Create a folder `src/app/footer/` with `footer.ts`, `footer.html`, `footer.css`.
@@ -12,8 +10,6 @@
 This is exactly what `ng g c footer` does for you (plus a `.spec.ts` test file).
 
 ### 💻 Code: Footer component created manually
-
-_Source: [branch `component-Insideloop, footer-component-without-cli`](https://github.com/anil-sidhu/angular-21/tree/component-Insideloop) of the course repo._
 
 **`src/app/app.html`**
 
@@ -67,7 +63,7 @@ import { Component, signal } from "@angular/core";
 })
 
 export class Footer{
-name=signal("Anil sidhu")
+name=signal("John doe")
 }
 ```
 

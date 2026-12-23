@@ -1,7 +1,5 @@
 # 23. Angular Signals Getter and Setter
 
-> ⏱️ Video timestamp: [3:51:20](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=13880s)
-
 ## Using ngModel with signals via get/set
 
 `[(ngModel)]` needs a normal property. Wrap a signal with a **getter and setter**:
@@ -16,8 +14,6 @@ Then use `[(ngModel)]="uName"`. The same works for one key of an object signal (
 > Tip: `[(ngModel)]="userName"` also accepts a writable signal directly in recent Angular versions, but the getter/setter is the pattern taught here.
 
 ### 💻 Code: Getter/setter with signals
-
-_Source: [branch `two-way-binding-get-set`](https://github.com/anil-sidhu/angular-21/tree/two-way-binding-get-set) of the course repo._
 
 **`src/app/app.html`**
 
@@ -47,10 +43,10 @@ import { FormsModule } from '@angular/forms';
 })
 export class App {
 
-  userName=signal("Anil sidhu")
+  userName=signal("John doe")
   userData=signal({
     college:'iet alwar',
-    email:"anil@test.com"
+    email:"john@test.com"
   })
 
   get uName(){

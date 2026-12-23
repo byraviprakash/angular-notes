@@ -1,7 +1,5 @@
 # 22. Two-Way Data Binding
 
-> ⏱️ Video timestamp: [3:37:45](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=13065s)
-
 ## Two-way binding
 
 Two-way binding = **property binding + event binding** together: the input shows the value and changes the value.
@@ -15,8 +13,6 @@ Two-way binding = **property binding + event binding** together: the input shows
 > `[(ngModel)]` doesn't bind directly to a signal's inner value; see the next section for getter/setter.
 
 ### 💻 Code: Two-way binding
-
-_Source: [branch `two-way-binding`](https://github.com/anil-sidhu/angular-21/tree/two-way-binding) of the course repo._
 
 **`src/app/app.html`**
 
@@ -61,12 +57,12 @@ import { FormsModule } from '@angular/forms';
   styleUrl: './app.css'
 })
 export class App {
-//  name=signal('anil')
+//  name=signal('john')
 //  age=20
 userData=signal({
-  name:"anil sidhu",
+  name:"john doe",
   age:25,
-  email:"anil@test.com"
+  email:"john@test.com"
 })
 
 updateUserData(key:string,val:string){

@@ -1,7 +1,5 @@
 # 35. Pipes in Angular
 
-> ⏱️ Video timestamp: [5:31:19](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=19879s)
-
 ## Built-in pipes
 
 Pipes **transform a value for display** in the template: `{{ value | pipeName:arg1:arg2 }}`. Import `CommonModule` (or the single pipe like `UpperCasePipe`, `DatePipe`).
@@ -9,7 +7,7 @@ Pipes **transform a value for display** in the template: `{{ value | pipeName:ar
 | Pipe | Example | Output |
 |---|---|---|
 | `uppercase` / `lowercase` | `{{'abc' \| uppercase}}` | `ABC` |
-| `titlecase` | `{{'code step by step' \| titlecase}}` | `Code Step By Step` |
+| `titlecase` | `{{'learn angular by example' \| titlecase}}` | `Learn Angular By Example` |
 | `currency` | `{{10000 \| currency:'USD'}}` / `'INR'` / `'EUR'` | `$10,000.00` / `₹10,000.00` |
 | `date` | `{{today \| date:'short'}}`, `'full'`, `'dd'`, `'MM'`, `'yy'` | formatted date |
 | `json` | `{{user() \| json}}` | object as JSON text (debugging) |
@@ -17,11 +15,7 @@ Pipes **transform a value for display** in the template: `{{ value | pipeName:ar
 
 Pipes can be **chained**: `{{ title() | trimText | uppercase }}`.
 
-### First draft of the lesson
-
 ### 💻 Code: Pipes, first draft
-
-_Source: [commit `fb044c3`](https://github.com/anil-sidhu/angular-21/commit/fb044c3) of the course repo._
 
 **`src/app/app.html`**
 
@@ -67,11 +61,7 @@ export class App {
  
 ```
 
-### Final code of the lesson
-
 ### 💻 Code: Built-in pipes
-
-_Source: [branch `piples`](https://github.com/anil-sidhu/angular-21/tree/piples) of the course repo._
 
 **`src/app/app.html`**
 
@@ -110,14 +100,14 @@ import { Component, signal } from '@angular/core';
   styleUrl: './app.css'
 })
 export class App {
-  title=signal("code step by step")
+  title=signal("learn angular by example")
   name=signal("");
 
   amount=10000;
   date="8-24-2025";
   mobile="samsung"
   today= new Date()
-  user=signal({name:'anil',age:29,email:"code@test.com"})
+  user=signal({name:'john',age:29,email:"john@test.com"})
 }
  
 ```
@@ -125,7 +115,7 @@ export class App {
 ## 🧑‍🏫 Senior engineer notes
 
 
-- ❗ **Correction (date formats)**: in Angular's `date` pipe **`mm` means minutes and `MM` means month**. The lesson's `date:'mm'` / `date:'dd/mm/yy'` shows **minutes** where a month was intended. Use `date:'dd/MM/yy'`. Also `YY`/`YYYY` is the **week-based year**; for the normal calendar year use `yy`/`yyyy`.
+- ❗ **Correction (date formats)**: in Angular's `date` pipe **`mm` means minutes and `MM` means month**. The example's `date:'mm'` / `date:'dd/mm/yy'` shows **minutes** where a month was intended. Use `date:'dd/MM/yy'`. Also `YY`/`YYYY` is the **week-based year**; for the normal calendar year use `yy`/`yyyy`.
 - ❗ `date = "8-24-2025"` is not a standard date string, and browsers may parse it differently. Use ISO format `"2025-08-24"` or a `Date` object.
 - `currency` without a code defaults to **USD** (configurable with the `DEFAULT_CURRENCY_CODE` token). For Indian formatting with `₹` and lakh grouping, register the `en-IN` locale.
 - Pipes are **pure** by default, so they recalculate only when the input reference changes. That's why pipes are a good replacement for method calls in templates.

@@ -1,7 +1,5 @@
 # 32. Global State with Signals
 
-> ⏱️ Video timestamp: [5:08:05](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=18485s)
-
 ## Shared state with a service + signals
 
 - Create a store service: `ng g s store/counter`.
@@ -11,8 +9,6 @@
 - Two unrelated components (`DisplayCount`, `ControlCount`) share the same count with no `@Input`/`@Output`.
 
 ### 💻 Code: Global counter store
-
-_Source: [branch `global-store`](https://github.com/anil-sidhu/angular-21/tree/global-store) of the course repo._
 
 **`src/app/app.html`**
 

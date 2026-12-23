@@ -1,7 +1,5 @@
 # 20. @for and For Loop in Angular
 
-> ⏱️ Video timestamp: [3:16:47](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=11807s)
-
 ## @for
 
 ```html
@@ -15,11 +13,9 @@
 - **`track` is required**. It tells Angular how to identify each item (use a unique `id`; for a simple string list you can track the value itself).
 - Built-in context variables: `$index`, `$first`, `$last`, `$even`, `$odd`, `$count`.
 - Example uses `$even` for zebra rows, `$first` → "Admin", `$last` → "Guest", and `$count` for the total.
-- `@empty` block shows when the list is empty (used in the To-Do lesson).
+- `@empty` block shows when the list is empty (used in the To-Do section).
 
 ### 💻 Code: @for loop
-
-_Source: [branch `for-control-flow`](https://github.com/anil-sidhu/angular-21/tree/for-control-flow) of the course repo._
 
 **`src/app/app.html`**
 
@@ -65,9 +61,9 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
-  users=signal(["Anil","Sam","Peter","Bruce"])
+  users=signal(["John","Sam","Peter","Bruce"])
   usersDetail=signal([
-    { id:1, name:"Anil", surname:"sidhu", email:"anil@test.com"},
+    { id:1, name:"John", surname:"doe", email:"john@test.com"},
     { id:2, name:"sam", surname:"singh", email:"sam@test.com"},
     { id:3, name:"Peter", surname:"parker", email:"peter@test.com"},
     { id:4, name:"bruce", surname:"wayen", email:"bruce@test.com"},

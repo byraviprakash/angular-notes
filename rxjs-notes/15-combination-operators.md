@@ -1,6 +1,6 @@
 # 15. Combining Streams: `forkJoin`, `combineLatest`, `withLatestFrom`
 
-> 📚 Bonus section (not in the video). Commonly used RxJS in Angular 21, part 5 of 8.
+> 📚 Commonly used RxJS in Angular 21, part 5 of 8.
 
 | Function | Emits | Waits for | Use for |
 |---|---|---|---|

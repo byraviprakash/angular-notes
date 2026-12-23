@@ -1,7 +1,5 @@
 # 25. Directives in Angular 22
 
-> ⏱️ Video timestamp: [4:11:20](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=15080s)
-
 ## What are directives?
 
 Directives are classes that **add behaviour to elements** in the template.
@@ -16,8 +14,6 @@ Directives are classes that **add behaviour to elements** in the template.
 - You can also create **custom directives** with `ng g directive name`.
 
 ### 💻 Code: ngIf, ngFor and ngStyle
-
-_Source: [branch `Directives`](https://github.com/anil-sidhu/angular-21/tree/Directives) of the course repo._
 
 **`src/app/app.html`**
 
@@ -49,7 +45,7 @@ import { Component, signal } from '@angular/core';
 })
 export class App {
 isLogin= signal(true)
-users=signal(["anil","same","peter","bruce"])
+users=signal(["john","same","peter","bruce"])
 pColor="red"
 
 }

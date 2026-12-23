@@ -1,7 +1,5 @@
 # 47. Reactive Forms Validation
 
-> ⏱️ Video timestamp: [7:39:45](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=27585s)
-
 ## Validators
 
 - Add validators as the 2nd argument: `new FormControl('', [Validators.required, Validators.maxLength(20)])`.
@@ -12,8 +10,6 @@
 - Disable submit while invalid: `[disabled]="loginForm.invalid"`.
 
 ### 💻 Code: Reactive form validation
-
-_Source: [branch `reactive-forms-validation`](https://github.com/anil-sidhu/angular-21/tree/reactive-forms-validation) of the course repo._
 
 **`src/app/app.html`**
 

@@ -1,7 +1,5 @@
 # 53. Call API in Angular
 
-> ⏱️ Video timestamp: [8:32:00](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=30720s)
-
 ## GET request in a service
 
 1. Inject `HttpClient` in the service: `constructor(private http: HttpClient){}`.
@@ -10,8 +8,6 @@
 4. Render with `@for`.
 
 ### 💻 Code: Call the products API
-
-_Source: [branch `services`](https://github.com/anil-sidhu/angular-21/tree/services) of the course repo._
 
 **`src/app/app.css`**
 
@@ -94,7 +90,7 @@ export class Products {
 
 - Always handle errors: `.subscribe({ next: data => ..., error: err => this.error.set('Could not load products') })`. Show loading and error states in the UI.
 - HTTP observables complete after one response, so you don't need to unsubscribe from them. Long-lived streams (route params, `valueChanges`) do need cleanup (`takeUntilDestroyed()`).
-- `http.get<any>` throws away type safety, which the next lesson fixes with interfaces.
+- `http.get<any>` throws away type safety, which the next section fixes with interfaces.
 
 ---
 [⬅️ Previous](52-api-in-angular-22.md) · [🏠 Index](README.md) · [Next ➡️](54-interface-for-api-data-in-angular-22.md)

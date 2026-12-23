@@ -1,7 +1,5 @@
 # 57. Integrate JSON Server API in Angular
 
-> ⏱️ Video timestamp: [9:19:54](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=33594s)
-
 ## GET users from json-server
 
 - `UserService` with `url = "http://localhost:3000/users"` and `getUsers()` returning `this.http.get<users[]>(this.url)`.
@@ -9,8 +7,6 @@
 - `UserList` component subscribes in `ngOnInit` and renders the list.
 
 ### 💻 Code: User list from json-server
-
-_Source: [branch `get-api-integration-with-json-server`](https://github.com/anil-sidhu/angular-21/tree/get-api-integration-with-json-server) of the course repo._
 
 **`src/app/app.html`**
 
@@ -134,7 +130,7 @@ export class UserService {
 ## 🧑‍🏫 Senior engineer notes
 
 
-- Name things consistently: an interface for one record should be singular (`User`), and the list is `User[]`. The repo's `users` interface for one user is confusing.
+- Name things consistently: an interface for one record should be singular (`User`), and the list is `User[]`. The example's `users` interface for one user is confusing.
 - Add a **loading** state (`isLoading = signal(true)`) and an empty state (`@empty`) to the list.
 
 ---

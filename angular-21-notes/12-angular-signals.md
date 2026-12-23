@@ -1,7 +1,5 @@
 # 12. Angular Signals
 
-> ⏱️ Video timestamp: [2:03:28](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=7408s)
-
 ## What is a signal?
 
 A **signal** is a wrapper around a value that **notifies Angular when the value changes**, so only the parts of the UI that use it update. Signals are the base of zoneless change detection in Angular 21.
@@ -20,8 +18,6 @@ In the template, read it with `{{count()}}`.
 In the example, `data` is a plain number and `count` is a signal. The `effect()` runs again **only when a signal it reads changes** (`count()`), not when `data` changes. The effect also resets the count to 0 when it reaches 10.
 
 ### 💻 Code: Signal vs normal property
-
-_Source: [branch `signals`](https://github.com/anil-sidhu/angular-21/tree/signals) of the course repo._
 
 **`src/app/app.html`**
 

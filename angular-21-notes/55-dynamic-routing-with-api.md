@@ -1,7 +1,5 @@
 # 55. Dynamic Routing with API
 
-> ⏱️ Video timestamp: [8:53:07](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=31987s)
-
 ## Product list → product details from the API
 
 - Routes: `''` → `ProductList`, `'details/:id'` → `ProductDetails`.
@@ -10,8 +8,6 @@
 - `snapshot` reads the value **once**; use `paramMap.subscribe` if the same component can be reused for another id.
 
 ### 💻 Code: Product list and details
-
-_Source: [branch `data-type-of-api-call, dynamoc-routing-withapi`](https://github.com/anil-sidhu/angular-21/tree/data-type-of-api-call) of the course repo._
 
 **`src/app/app.html`**
 

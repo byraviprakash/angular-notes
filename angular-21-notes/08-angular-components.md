@@ -1,7 +1,5 @@
 # 08. Angular Components
 
-> ⏱️ Video timestamp: [1:11:34](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=4294s)
-
 ## What is a component?
 
 A component is a **reusable piece of UI**. It has:
@@ -18,8 +16,6 @@ A component is a **reusable piece of UI**. It has:
 > The `h1 { color: orange }` style in `profile.css` only affects the Profile component, not the parent.
 
 ### 💻 Code: Profile component used 5 times
-
-_Source: [branch `components`](https://github.com/anil-sidhu/angular-21/tree/components) of the course repo._
 
 **`src/app/app.html`**
 
@@ -47,8 +43,8 @@ import { Profile } from './profile/profile';
   styleUrl: './app.css'
 })
 export class App {
- name="Anil sidhu"
- email="anil@test.com"
+ name="John doe"
+ email="john@test.com"
  getName(a:number,b:number){
   return a+b;
  }

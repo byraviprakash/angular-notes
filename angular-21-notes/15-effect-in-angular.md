@@ -1,7 +1,5 @@
 # 15. Effect in Angular
 
-> ⏱️ Video timestamp: [2:24:38](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=8678s)
-
 ## effect()
 
 - An effect is a function that **runs whenever a signal it reads changes** (and once at start).
@@ -11,8 +9,6 @@
 - The example changes the speed text color: green below 80, orange 80–119, red 120+. `[style.color]="color"` applies it.
 
 ### 💻 Code: Effects: speed meter and fruit
-
-_Source: [branch `effects`](https://github.com/anil-sidhu/angular-21/tree/effects) of the course repo._
 
 **`src/app/app.html`**
 
@@ -74,12 +70,10 @@ export class App {
 }
 ```
 
-### Extra in the repo: an effect that reads no signal
-A small commit later in the repo (after the pipes lesson) shows an effect that reads **no** signal. It runs only once, even when `count` changes, because effects track only the signals they read.
+### Extra: an effect that reads no signal
+This effect reads **no** signal. It runs only once, even when `count` changes, because effects track only the signals they read.
 
 ### 💻 Code: Effect without dependencies
-
-_Source: [commit `2b2cef6`](https://github.com/anil-sidhu/angular-21/commit/2b2cef6) of the course repo._
 
 **`src/app/app.html`**
 

@@ -1,14 +1,12 @@
 # 65. Deploy Angular App
 
-> ⏱️ Video timestamp: [10:44:39](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=38679s)
-
-## Deploy to Vercel (as in the repo commits "test vercel")
+## Deploy to Vercel
 
 1. Push the project to **GitHub**.
 2. On <https://vercel.com> → **Add New → Project** → import the repo.
 3. Vercel detects Angular. Check the settings:
    - Build command: `ng build` (or `npm run build`)
-   - Output directory: `dist/angular-21-tut/browser`
+   - Output directory: `dist/angular-21-app/browser`
 4. Click **Deploy**. Every push to the main branch redeploys automatically.
 
 Or with the CLI:
@@ -19,11 +17,9 @@ vercel          # preview deploy
 vercel --prod   # production deploy
 ```
 
-The repo first replaced `app.html` with a dummy static page to test hosting (shown below for completeness), then with a single heading, and finally reverted it.
+To test hosting, you can temporarily replace `app.html` with a dummy static page (shown below) or a single heading, then revert it.
 
 ### 💻 Code: Dummy test page used for the deploy test
-
-_Source: [commit `85e6f07`](https://github.com/anil-sidhu/angular-21/commit/85e6f07) of the course repo._
 
 **`src/app/app.html`**
 
@@ -126,10 +122,10 @@ _Source: [commit `85e6f07`](https://github.com/anil-sidhu/angular-21/commit/85e6
 </html>
 ```
 
-The second deploy test commit (`469a2ec`) replaced `app.html` with:
+A minimal alternative for `app.html`:
 
 ```html
-<h1>Code step by step</h1>
+<h1>Learn angular by example</h1>
 ```
 
 ### SPA routing on static hosts
@@ -144,7 +140,7 @@ Other hosts: Netlify, Firebase Hosting (`ng add @angular/fire`), GitHub Pages (`
 ## 🧑‍🏫 Senior engineer notes
 
 
-- ❗ The repo's "test vercel" commit replaced the whole app template with a single heading and then reverted it ("undo"). Don't test deploys by editing production code; use **preview deployments** (every branch/PR gets its own URL on Vercel/Netlify).
+- ❗ Replacing the app template is only OK for a first hosting test. Don't test deploys by editing production code; use **preview deployments** (every branch/PR gets its own URL on Vercel/Netlify).
 - Set up **CI** (e.g. GitHub Actions) to run `ng build` and `ng test` on every pull request before deploying.
 - Configure caching: hashed files (`main-XXXX.js`) can be cached forever, but `index.html` must **not** be cached long, or users keep loading old versions.
 

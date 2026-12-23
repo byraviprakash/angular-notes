@@ -1,6 +1,6 @@
 # 16. Unsubscribing: `takeUntilDestroyed`, `takeUntil`, `take`, `first`
 
-> 📚 Bonus section (not in the video). Commonly used RxJS in Angular 21, part 6 of 8.
+> 📚 Commonly used RxJS in Angular 21, part 6 of 8.
 
 ## Do I need to unsubscribe?
 
