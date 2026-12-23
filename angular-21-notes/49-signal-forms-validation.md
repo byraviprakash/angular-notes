@@ -1,7 +1,5 @@
 # 49. Signal Forms Validation
 
-> ⏱️ Video timestamp: [7:58:32](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=28712s)
-
 ## Validation with a schema function
 
 Pass a second argument to `form()`: a function that receives the field paths and applies validators:
@@ -19,8 +17,6 @@ form(this.loginModel, (field) => {
 - Whole-form state: `loginForm().invalid()` to disable the button.
 
 ### 💻 Code: Signal form validation
-
-_Source: [branch `signal-form-validation`](https://github.com/anil-sidhu/angular-21/tree/signal-form-validation) of the course repo._
 
 **`src/app/app.html`**
 

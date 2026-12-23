@@ -1,6 +1,6 @@
 # 14. Error Handling: `catchError`, `retry`, `finalize`
 
-> 📚 Bonus section (not in the video). Commonly used RxJS in Angular 21, part 4 of 8.
+> 📚 Commonly used RxJS in Angular 21, part 4 of 8.
 
 ## 10. `catchError`: recover or rethrow
 

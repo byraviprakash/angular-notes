@@ -1,6 +1,6 @@
 # 19. RxJS in Angular 21: Senior Cheat Sheet
 
-> 📚 Bonus section (not in the video). Quick reference for sections 11–18 plus the common mistakes I see in code review.
+> 📚 Quick reference for sections 11–18 plus the common mistakes I see in code review.
 
 ## "Which operator do I need?"
 

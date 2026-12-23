@@ -1,7 +1,5 @@
 # 09. Events and Click Event in Angular
 
-> ⏱️ Video timestamp: [1:22:45](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=4965s)
-
 ## Event binding
 
 Syntax: `(eventName)="handler()"`. It runs a component method when a DOM event happens.
@@ -19,8 +17,6 @@ Syntax: `(eventName)="handler()"`. It runs a component method when a DOM event h
 - Note: `(click)="showUserName"` (without `()`) does **nothing**; you must call the function.
 
 ### 💻 Code: Click event: counter
-
-_Source: [branch `click-event-event-binding`](https://github.com/anil-sidhu/angular-21/tree/click-event-event-binding) of the course repo._
 
 **`src/app/app.html`**
 
@@ -65,8 +61,6 @@ export class App {
 ### Example 2: Common events
 
 ### 💻 Code: Different event types
-
-_Source: [branch `events`](https://github.com/anil-sidhu/angular-21/tree/events) of the course repo._
 
 **`src/app/app.css`**
 
@@ -136,7 +130,7 @@ console.log(eventName);
 - `this.count>0 && this.count--` works, but in a code review I'd ask for a plain `if (this.count > 0) this.count--;`. Using `&&` as a statement hurts readability.
 - `(input)` fires on every keystroke; `(change)` fires when the value is committed (blur/enter for inputs, selection for `<select>`). Pick the one that fits; don't do heavy work on `(input)` without debouncing.
 - Key events have filters: `(keyup.enter)="save()"`, `(keydown.escape)="close()"`.
-- Since the counter uses a **plain field**, it still updates because Angular marks the component dirty on a template event. If the same value were changed from a `setTimeout` or a subscription, an OnPush/zoneless app would **not** re-render. That's why the course moves to signals.
+- Since the counter uses a **plain field**, it still updates because Angular marks the component dirty on a template event. If the same value were changed from a `setTimeout` or a subscription, an OnPush/zoneless app would **not** re-render. That's why the next sections move to signals.
 
 ---
 [⬅️ Previous](08-angular-components.md) · [🏠 Index](README.md) · [Next ➡️](10-data-types-in-angular.md)

@@ -1,7 +1,5 @@
 # 42. Dynamic Routing in Angular
 
-> ⏱️ Video timestamp: [6:44:17](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=24257s)
-
 ## List → details page
 
 - A `UserService` returns a list of users.
@@ -10,8 +8,6 @@
 - `UserDetails` reads `id` from route params and finds the user in the list.
 
 ### 💻 Code: Users list and user details
-
-_Source: [branch `dynamic-routes`](https://github.com/anil-sidhu/angular-21/tree/dynamic-routes) of the course repo._
 
 **`src/app/app.routes.ts`**
 
@@ -149,7 +145,7 @@ export class UserService {
   userList(){
     return [
       {
-        id:1,name:'Anil',email:"anil@test.com",city:'delhi',
+        id:1,name:'John',email:"john@test.com",city:'delhi',
       },
       {
         id:2,name:'Sam',email:"sam@test.com",city:'noida',

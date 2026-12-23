@@ -1,12 +1,10 @@
 # 09. Custom Observer Class
 
-> ⏱️ Video timestamp: [31:32](https://www.youtube.com/watch?v=yJdh1_FbtjU&t=1892s)
-
 ## Idea
 
-The object you pass to `subscribe({ next, error, complete })` can also be an instance of a class that `implements Observer<T>`. The only benefit is **reuse**: the same handling logic in several places. The video itself says this is rare in practice; you just need to recognise it.
+The object you pass to `subscribe({ next, error, complete })` can also be an instance of a class that `implements Observer<T>`. The only benefit is **reuse**: the same handling logic in several places. This is rare in practice; you just need to recognise it.
 
-### 💻 Code: the reusable observer (⚠️ reconstructed from the video)
+### 💻 Code: the reusable observer
 
 **`src/app/custom-observer.ts`**
 
@@ -35,7 +33,7 @@ import { Component } from '@angular/core';
 import { from } from 'rxjs';
 import { CustomObserver } from './custom-observer';
 
-@Component({ selector: 'app-root', template: `<h1>RxJS course</h1>` })
+@Component({ selector: 'app-root', template: `<h1>RxJS app</h1>` })
 export class App {
   constructor() {
     const numbers$ = from([1, 2, 3, 4, 5]);
@@ -49,7 +47,7 @@ export class App {
 
 ## 🧑‍🏫 Senior engineer notes
 
-- ❗ **Correction (error type):** the video types the error parameter as `string`. In the `Observer<T>` interface it's `error: (err: any) => void`, and in practice an error can be anything (`Error`, `HttpErrorResponse`, a string). Type it as `unknown` and narrow.
+- ❗ **Error type:** don't type the error parameter as `string`. In the `Observer<T>` interface it's `error: (err: any) => void`, and in practice an error can be anything (`Error`, `HttpErrorResponse`, a string). Type it as `unknown` and narrow.
 - If you want shared behaviour across streams, a **custom operator** is usually the better tool than an observer class, because it stays composable inside `pipe()`:
 
 ### 💻 Code: reusable logging as an operator instead of an observer class

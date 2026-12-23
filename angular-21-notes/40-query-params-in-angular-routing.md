@@ -1,8 +1,6 @@
 # 40. Query Params in Angular Routing
 
-> ⏱️ Video timestamp: [6:21:42](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=22902s)
-
-## Query parameters (`/profile?id=1&name=anil&age=29`)
+## Query parameters (`/profile?id=1&name=john&age=29`)
 
 **Send:**
 - In HTML: `<a routerLink="/profile" [queryParams]="{id: 2, name: 'sam', age: 25}">`.
@@ -18,15 +16,13 @@ Query params are optional and good for filters, search, sort, pagination.
 
 ### 💻 Code: Query params
 
-_Source: [branch `query-params`](https://github.com/anil-sidhu/angular-21/tree/query-params) of the course repo._
-
 **`src/app/pages/home/home.html`**
 
 ```html
 <h1>Home Page</h1>
 <a routerLink="/profile"
 [queryParams]="{id:userData().id,name:userData().name,age:userData().age}"
->Go To Anil's Profile</a>
+>Go To John's Profile</a>
 <br>
 <a routerLink="/profile"
 [queryParams]="{id:2,name:'sam',age:25}"
@@ -49,7 +45,7 @@ import { Router, RouterLink } from '@angular/router';
 })
 export class Home {
   constructor(public route:Router){}
-userData=signal({name:'anil',age:29,id:1})
+userData=signal({name:'john',age:29,id:1})
 
 goToProfile(){
   this.route.navigate(['profile'],{

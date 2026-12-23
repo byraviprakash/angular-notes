@@ -1,7 +1,5 @@
 # 38. Header Component for Angular Routing
 
-> ⏱️ Video timestamp: [6:04:30](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=21870s)
-
 ## A reusable header with active links
 
 - Move the links into a `Header` component (`ng g c components/header`), and use `<app-header>` above `<router-outlet>`.
@@ -9,8 +7,6 @@
 - For the Home link (`/`), use **`[routerLinkActiveOptions]="{exact:true}"`**, otherwise Home is "active" on every page because every URL starts with `/`.
 
 ### 💻 Code: Header with active links
-
-_Source: [branch `header-with-routing`](https://github.com/anil-sidhu/angular-21/tree/header-with-routing) of the course repo._
 
 **`src/app/app.html`**
 

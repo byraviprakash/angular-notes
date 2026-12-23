@@ -1,7 +1,5 @@
 # 50. Template-Driven Forms
 
-> ⏱️ Video timestamp: [8:08:38](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=29318s)
-
 ## Template-driven forms
 
 - Import `FormsModule`.
@@ -11,8 +9,6 @@
 - Works with `input`, `select`, `range`, `textarea`.
 
 ### 💻 Code: Template-driven form
-
-_Source: [branch `template-driven-form`](https://github.com/anil-sidhu/angular-21/tree/template-driven-form) of the course repo._
 
 **`src/app/app.html`**
 

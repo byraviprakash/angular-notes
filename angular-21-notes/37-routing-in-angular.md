@@ -1,7 +1,5 @@
 # 37. Routing in Angular
 
-> ⏱️ Video timestamp: [5:55:10](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=21310s)
-
 ## Basic routing
 
 1. Create page components: `ng g c pages/home`, `pages/about`, `pages/login`, `pages/profile`.
@@ -11,8 +9,6 @@
 5. Use **`routerLink="/about"`** (not `href`) for links, and import `RouterLink`. `routerLink` changes the page without reloading the app.
 
 ### 💻 Code: Routes and links
-
-_Source: [branch `routing`](https://github.com/anil-sidhu/angular-21/tree/routing) of the course repo._
 
 **`src/app/app.html`**
 

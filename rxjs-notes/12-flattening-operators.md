@@ -1,6 +1,6 @@
 # 12. Flattening Operators: `switchMap`, `mergeMap`, `concatMap`, `exhaustMap`
 
-> 📚 Bonus section (not in the video). Commonly used RxJS in Angular 21, part 2 of 8.
+> 📚 Commonly used RxJS in Angular 21, part 2 of 8.
 
 ## The problem they solve
 

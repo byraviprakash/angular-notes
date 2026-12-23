@@ -1,7 +1,5 @@
 # 14. Computed Signals in Angular
 
-> ⏱️ Video timestamp: [2:15:40](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=8140s)
-
 ## computed()
 
 - `area = computed(() => this.height() * this.width())`
@@ -11,8 +9,6 @@
 - With a plain variable (`this.area = this.height * this.width`) you'd have to recalculate manually every time (see the commented line).
 
 ### 💻 Code: Computed area
-
-_Source: [branch `computed-signals`](https://github.com/anil-sidhu/angular-21/tree/computed-signals) of the course repo._
 
 **`src/app/app.html`**
 

@@ -1,7 +1,5 @@
 # 04. `of` and `from`
 
-> ⏱️ Video timestamp: [9:08](https://www.youtube.com/watch?v=yJdh1_FbtjU&t=548s)
-
 ## `of(value)`: emit the value as-is
 
 `of([1, 2, 3, 4, 5])` creates an `Observable<number[]>` that emits **one** value (the whole array) and then completes.
@@ -14,7 +12,7 @@
 
 End observable variable names with `$` (`numbers$`, `users$`). It's a convention, not a rule, but it makes streams obvious at a glance.
 
-### 💻 Code: `of` vs `from` (as shown in the video, in Angular 21 file names)
+### 💻 Code: `of` vs `from` (Angular 21 file names)
 
 **`src/app/app.ts`**
 
@@ -46,7 +44,7 @@ export class App {
 **`src/app/app.html`**
 
 ```html
-<h1>RxJS course</h1>
+<h1>RxJS app</h1>
 <p>Last value: {{ data }}</p>  <!-- shows 5 -->
 ```
 
@@ -79,9 +77,9 @@ data = toSignal(from([1, 2, 3, 4, 5]), { initialValue: 0 });
 
 ## 🧑‍🏫 Senior engineer notes
 
-- ❗ **Correction (terminology):** the video calls `of` and `from` "operators". They are **creation functions**. "Operators" in RxJS usually means **pipeable operators** that go inside `.pipe()` (`map`, `filter`, `switchMap`…). Interviewers notice this difference.
-- ❗ **Correction (why the plain field works here):** the plain `data = 0` field renders 5 only because `from([...])` emits **synchronously inside the constructor**, before Angular's first render. If the source were async (HTTP, timer, click), a zoneless Angular 21 app would not re-render after `this.data = ...`. Use a signal.
-- The video mentions `learnrxjs.io` as friendlier than the official docs. It's a good learning site, but some pages are old; **rxjs.dev** is the source of truth for current (RxJS 7.8) signatures and deprecations.
+- ❗ **Terminology:** `of` and `from` are often called "operators". They are **creation functions**. "Operators" in RxJS usually means **pipeable operators** that go inside `.pipe()` (`map`, `filter`, `switchMap`…). Interviewers notice this difference.
+- ❗ **Why the plain field works here:** the plain `data = 0` field renders 5 only because `from([...])` emits **synchronously inside the constructor**, before Angular's first render. If the source were async (HTTP, timer, click), a zoneless Angular 21 app would not re-render after `this.data = ...`. Use a signal.
+- `learnrxjs.io` is a good learning site and friendlier than the official docs, but some pages are old; **rxjs.dev** is the source of truth for current (RxJS 7.8) signatures and deprecations.
 - `from` also accepts promises, iterables (`Set`, `Map`, generators) and other observable-like objects. Strings are iterable too: `from('abc')` emits `'a'`, `'b'`, `'c'`, which surprises people.
 
 ---

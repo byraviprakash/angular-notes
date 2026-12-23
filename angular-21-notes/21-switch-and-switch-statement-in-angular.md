@@ -1,7 +1,5 @@
 # 21. @switch and Switch Statement in Angular
 
-> ⏱️ Video timestamp: [3:29:38](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=12578s)
-
 ## @switch
 
 ```html
@@ -16,8 +14,6 @@
 - `@default` renders when no case matches.
 
 ### 💻 Code: @switch status example
-
-_Source: [branch `switch-control-flow`](https://github.com/anil-sidhu/angular-21/tree/switch-control-flow) of the course repo._
 
 **`src/app/app.html`**
 

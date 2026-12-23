@@ -1,7 +1,5 @@
 # 10. Data Types in Angular
 
-> ⏱️ Video timestamp: [1:39:19](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=5959s)
-
 ## TypeScript types in components
 
 - Type a property: `data: number = 20`. Assigning a string later gives a compile error.
@@ -14,14 +12,12 @@
 
 ### 💻 Code: Data types
 
-_Source: [branch `data-type`](https://github.com/anil-sidhu/angular-21/tree/data-type) of the course repo._
-
 **`src/app/app.html`**
 
 ```html
 <h1>Data Type</h1>
 <h2>{{data}}</h2>
-<button (click)="updateData(60,'anil sidhu')" >Update Data</button>
+<button (click)="updateData(60,'john doe')" >Update Data</button>
 <button (click)="handleEvent($event)" >Click</button>
 <input type="text" (change)="handleEvent($event)" >
 <div (mouseenter)="handleEvent($event)">

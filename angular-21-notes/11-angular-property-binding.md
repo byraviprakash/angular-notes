@@ -1,7 +1,5 @@
 # 11. Angular Property Binding
 
-> ⏱️ Video timestamp: [1:55:04](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=6904s)
-
 ## Property binding
 
 Syntax: `[property]="expression"`. It sets a **DOM property** of an element from component data.
@@ -16,8 +14,6 @@ Syntax: `[property]="expression"`. It sets a **DOM property** of an element from
 Toggle a value with a method: `this.btnDisable = !this.btnDisable`.
 
 ### 💻 Code: Property binding
-
-_Source: [branch `property-binding`](https://github.com/anil-sidhu/angular-21/tree/property-binding) of the course repo._
 
 **`src/app/app.html`**
 

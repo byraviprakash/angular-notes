@@ -1,7 +1,5 @@
 # 51. Services in Angular
 
-> ⏱️ Video timestamp: [8:16:18](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=29778s)
-
 ## Services and dependency injection
 
 - A **service** is a class for logic/data that is shared across components (API calls, state, helpers). Generate: `ng g s services/product-service`.
@@ -10,8 +8,6 @@
 - The service's constructor runs only **once** ("service called" is logged one time).
 
 ### 💻 Code: Product service with local data
-
-_Source: [commit `8203aaa`](https://github.com/anil-sidhu/angular-21/commit/8203aaa) of the course repo._
 
 **`src/app/app.html`**
 
@@ -78,12 +74,10 @@ export class ProductService {
 }
 ```
 
-### Extra in the repo: component lifecycle (branch `life-cycle-methods`)
-This lesson is in the repo just before services. Lifecycle hooks: `constructor` → `ngOnChanges` (when an `@Input` changes) → `ngOnInit` (once, after inputs are set) → `ngDoCheck` → … → `ngOnDestroy` (when removed, e.g. hidden by `@if`). Newer render hooks: `afterNextRender()` (once after the next render) and `afterEveryRender()` (after every render).
+### Extra: component lifecycle
+Lifecycle hooks: `constructor` → `ngOnChanges` (when an `@Input` changes) → `ngOnInit` (once, after inputs are set) → `ngDoCheck` → … → `ngOnDestroy` (when removed, e.g. hidden by `@if`). Newer render hooks: `afterNextRender()` (once after the next render) and `afterEveryRender()` (after every render).
 
 ### 💻 Code: Lifecycle methods
-
-_Source: [branch `life-cycle-methods`](https://github.com/anil-sidhu/angular-21/tree/life-cycle-methods) of the course repo._
 
 **`src/app/app.html`**
 
@@ -115,7 +109,7 @@ import { Child } from './child/child';
 })
 export class App {
  
-  name="anil"
+  name="john"
   count=0;
   showChild=true
 constructor(){
@@ -135,7 +129,7 @@ constructor(){
 }
 // ngOnInit(){
 //   console.warn("ngOnInit");
-//   this.name="sidhu"
+//   this.name="doe"
   
 // }
 
@@ -195,7 +189,7 @@ export class Child {
 
 
 - Use `inject()`: `private productService = inject(ProductService);`.
-- Lifecycle notes for the repo extra: use **`ngOnInit`** for initial data loading (inputs are available), not the constructor; avoid `ngDoCheck` (it runs very often). With signal inputs, `computed`/`effect` replace most `ngOnChanges` use cases.
+- Lifecycle notes: use **`ngOnInit`** for initial data loading (inputs are available), not the constructor; avoid `ngDoCheck` (it runs very often). With signal inputs, `computed`/`effect` replace most `ngOnChanges` use cases.
 - `afterNextRender` / `afterEveryRender` are for direct DOM work (measuring, third-party widgets). They don't run during server-side rendering.
 
 ---

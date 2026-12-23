@@ -1,7 +1,5 @@
 # 45. Forms in Angular
 
-> ⏱️ Video timestamp: [7:19:08](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=26348s)
-
 ## Types of forms in Angular
 
 | | Template-driven | Reactive | Signal Forms (new) |
@@ -14,8 +12,6 @@
 The next sections cover each type with code.
 
 ### 💻 Code: Starting point for forms
-
-_Source: [commit `3513cfd`](https://github.com/anil-sidhu/angular-21/commit/3513cfd) of the course repo._
 
 **`src/app/app.html`**
 

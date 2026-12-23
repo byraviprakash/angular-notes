@@ -1,7 +1,5 @@
 # 19. Angular 22 Control Flow Statements
 
-> ⏱️ Video timestamp: [3:04:24](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=11064s)
-
 ## @if / @else if / @else
 
 The built-in control flow (no import needed):
@@ -21,8 +19,6 @@ The built-in control flow (no import needed):
 - Reading the selected value: `(event.target as HTMLSelectElement).value`.
 
 ### 💻 Code: @if / @else examples
-
-_Source: [branch `if-else`](https://github.com/anil-sidhu/angular-21/tree/if-else) of the course repo._
 
 **`src/app/app.html`**
 
@@ -99,8 +95,6 @@ export class App {
 ### More @if examples (vote eligibility, grades, toggle, login)
 
 ### 💻 Code: More control flow examples
-
-_Source: [branch `control-flow`](https://github.com/anil-sidhu/angular-21/tree/control-flow) of the course repo._
 
 **`src/app/app.html`**
 

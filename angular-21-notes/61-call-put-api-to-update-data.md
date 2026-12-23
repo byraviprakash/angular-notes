@@ -1,7 +1,5 @@
 # 61. Call PUT API to Update Data
 
-> ⏱️ Video timestamp: [10:06:00](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=36360s)
-
 ## Update a user (PUT)
 
 - Service: ``userEdit(data: users, id: string) { return this.http.put<users>(`${this.url}/${id}`, data) }``.
@@ -9,8 +7,6 @@
 - `PUT` replaces the whole record; `PATCH` updates only the sent fields.
 
 ### 💻 Code: Update user with PUT
-
-_Source: [branch `put-api, style-with-cline`](https://github.com/anil-sidhu/angular-21/tree/put-api) of the course repo._
 
 **`src/app/components/edit-user/edit-user.html`**
 

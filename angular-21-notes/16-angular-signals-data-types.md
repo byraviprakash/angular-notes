@@ -1,12 +1,10 @@
 # 16. Angular Signals Data Types
 
-> ⏱️ Video timestamp: [2:36:17](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=9377s)
-
 ## Typing signals
 
 - `WritableSignal<T>` – type of a signal created with `signal()`.
 - `Signal<T>` – read-only type (e.g. a `computed()`).
-- Generic on creation: `signal<string>("anil")`.
+- Generic on creation: `signal<string>("john")`.
 - Arrays: `WritableSignal<string[]>`; add an item immutably with `update`:
   `this.users.update(item => [...item, 'bruce'])`.
 
@@ -15,8 +13,6 @@ import { Signal, WritableSignal, signal, computed } from '@angular/core';
 ```
 
 ### 💻 Code: Signal data types
-
-_Source: [branch `signals-data-type`](https://github.com/anil-sidhu/angular-21/tree/signals-data-type) of the course repo._
 
 **`src/app/app.html`**
 
@@ -38,12 +34,12 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
-  data:WritableSignal<string > = signal<string>("anil");
-  users:WritableSignal<string[]>= signal(['anil','sidhu','peter'])
+  data:WritableSignal<string > = signal<string>("john");
+  users:WritableSignal<string[]>= signal(['john','doe','peter'])
   speed:Signal<number> = computed<number>(()=>90)
 
   handleData(){
-    this.data.set("Sidhu")
+    this.data.set("Doe")
     this.users.update((item)=>[...item,'bruce'])
     console.log(this.users());
     
@@ -52,12 +48,10 @@ export class App {
 }
 ```
 
-### Extra in the repo: Counter app with signals
-This small project (branch `counter-app-with-signal`) uses `update()` for increment/decrement and `set(0)` for reset.
+### Extra: Counter app with signals
+This small project uses `update()` for increment/decrement and `set(0)` for reset.
 
 ### 💻 Code: Counter app
-
-_Source: [branch `counter-app-with-signal`](https://github.com/anil-sidhu/angular-21/tree/counter-app-with-signal) of the course repo._
 
 **`src/app/app.css`**
 
@@ -167,7 +161,7 @@ export class App {
 ## 🧑‍🏫 Senior engineer notes
 
 
-- Usually you don't need to write `WritableSignal<string>`; TypeScript **infers** it from `signal("anil")`. Add explicit generics when the initial value doesn't describe the full type: `signal<User | null>(null)`, `signal<string[]>([])`.
+- Usually you don't need to write `WritableSignal<string>`; TypeScript **infers** it from `signal("john")`. Add explicit generics when the initial value doesn't describe the full type: `signal<User | null>(null)`, `signal<string[]>([])`.
 - **Never mutate** arrays/objects inside a signal (`this.users().push('x')`). The signal won't notify because the reference didn't change. Always create a new array/object with `update(list => [...list, x])`.
 - Expose read-only views from services: `readonly count = this._count.asReadonly();`.
 

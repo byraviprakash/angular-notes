@@ -1,15 +1,13 @@
 # 28. ngSwitch Directive in Angular
 
-> ⏱️ Video timestamp: [4:32:15](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=16335s)
-
 ## [ngSwitch]
 
 `ngSwitch` is an attribute directive on the container, and `*ngSwitchCase` / `*ngSwitchDefault` are structural directives on the children.
 
-> ⚠️ **Reconstructed example**: this lesson's code is not in the course repo (no branch for it). The code below follows the same "status" example used in the `@switch` lesson, written with `ngSwitch`.
+The code below follows the same "status" example used in the `@switch` section, written with `ngSwitch`.
 
 ```ts
-// app.ts (reconstructed)
+// app.ts
 import { CommonModule } from '@angular/common';
 import { Component, signal } from '@angular/core';
 
@@ -29,7 +27,7 @@ export class App {
 ```
 
 ```html
-<!-- app.html (reconstructed) -->
+<!-- app.html -->
 <select (change)="handleSwitch($event)">
   <option value="notStarted">Not Started</option>
   <option value="loading">loading in progress</option>

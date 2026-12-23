@@ -1,7 +1,5 @@
 # 27. ngIf Directive in Angular
 
-> ⏱️ Video timestamp: [4:25:22](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=15922s)
-
 ## *ngIf
 
 ```html
@@ -18,7 +16,7 @@
 - The `else` branch needs an `<ng-template>` with a template reference variable (`#loginBlock`).
 - Needs `NgIf` / `CommonModule` in `imports`.
 
-The lesson's code is in the **Directives** section: `<h1 *ngIf="isLogin()">Welcome User</h1>` with `isLogin = signal(true)`.
+The code is in the **Directives** section: `<h1 *ngIf="isLogin()">Welcome User</h1>` with `isLogin = signal(true)`.
 
 ## 🧑‍🏫 Senior engineer notes
 

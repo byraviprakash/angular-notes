@@ -1,7 +1,5 @@
 # 02. Angular Setup in macOS
 
-> ⏱️ Video timestamp: [4:00](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=240s)
-
 ## Steps
 
 1. **Install Node.js (LTS)** from <https://nodejs.org>. Angular 21 needs a recent Node LTS (v20.19+, v22.12+ or v24+).
@@ -26,10 +24,10 @@ sudo npm install -g @angular/cli
 ng version
 ```
 
-5. **Create a new project** (the course project is called `angular-21-tut`):
+5. **Create a new project** (these notes call it `angular-21-app`):
 
 ```bash
-ng new angular-21-tut
+ng new angular-21-app
 ```
 
 The CLI asks a few questions:
@@ -40,7 +38,7 @@ The CLI asks a few questions:
 6. **Run the app**:
 
 ```bash
-cd angular-21-tut
+cd angular-21-app
 ng serve        # or: npm start
 ```
 

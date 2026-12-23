@@ -1,6 +1,6 @@
 # 11. `pipe`, `map`, `filter`, `tap`
 
-> 📚 Bonus section (not in the video). Commonly used RxJS in Angular 21, part 1 of 8. RxJS version used by Angular 21: **7.8.x**.
+> 📚 Commonly used RxJS in Angular 21, part 1 of 8. RxJS version used by Angular 21: **7.8.x**.
 
 ## `pipe()` in one minute
 

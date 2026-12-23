@@ -1,7 +1,5 @@
 # 13. Types of Angular Signals
 
-> ⏱️ Video timestamp: [2:12:33](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=7953s)
-
 ## Kinds of signals
 
 | Type | Created with | Can you `set()` it? | Use |

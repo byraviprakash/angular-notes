@@ -1,18 +1,14 @@
 # 17. Get and Set Values with Input Fields
 
-> ⏱️ Video timestamp: [2:43:52](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=9832s)
-
 ## Read input values into a signal
 
 - `[value]="name()"` shows the signal value in the input.
 - `(input)="setValue($event.target.value)"` updates the signal on every key press.
-- A **Reset** button sets a fixed value with `this.name.set("Anil Sidhu")` and the input updates too.
+- A **Reset** button sets a fixed value with `this.name.set("John Doe")` and the input updates too.
 
 > If TypeScript complains that `target` may be null / has no `value`, use `$any($event.target).value` or cast in the class: `(event.target as HTMLInputElement).value`.
 
 ### 💻 Code: Get & set an input value
-
-_Source: [commit `ac45aee`](https://github.com/anil-sidhu/angular-21/commit/ac45aee) of the course repo._
 
 **`src/app/app.css`**
 
@@ -78,7 +74,7 @@ export class App {
  name:WritableSignal<string> = signal('')
 
  resetValue(){
-  this.name.set("Anil Sidhu")
+  this.name.set("John Doe")
  }
  setValue(val:string){
   this.name.set(val)
@@ -87,11 +83,9 @@ export class App {
 }
 ```
 
-### Final commit of this lesson: setting string and array signals
+### Setting string and array signals
 
 ### 💻 Code: set() and update() on signals
-
-_Source: [branch `get-set-values`](https://github.com/anil-sidhu/angular-21/tree/get-set-values) of the course repo._
 
 **`src/app/app.ts`**
 
@@ -106,8 +100,8 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
- user = signal("anil")
- users= signal(['anil','sam','peter'])
+ user = signal("john")
+ users= signal(['john','sam','peter'])
 
 
  updateSignal(){

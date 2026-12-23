@@ -1,18 +1,14 @@
 # 39. 404 Page and Redirection in Angular Routing
 
-> ⏱️ Video timestamp: [6:12:17](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=22337s)
-
 ## Wildcard route
 
 - `{ path: "**", component: PageNotFound }` matches **any URL that no other route matched**.
 - It **must be the last route**, because routes are matched in order.
 - Or redirect unknown URLs to home: `{ path: "**", redirectTo: '' }`.
 
-> The `404-page` branch also contains the first version of the query-params code (Home and Profile). That code is explained in the next section.
+> The code below also contains a first version of the query-params code (Home and Profile). That code is explained in the next section.
 
 ### 💻 Code: 404 page
-
-_Source: [branch `404-page`](https://github.com/anil-sidhu/angular-21/tree/404-page) of the course repo._
 
 **`src/app/app.routes.ts`**
 
@@ -41,11 +37,11 @@ export const routes: Routes = [
 <h1>Home Page</h1>
 <a 
 [routerLink]="['/profile']"
-[queryParams]="{name:'anil',age:'29',id:20}"
+[queryParams]="{name:'john',age:'29',id:20}"
 
->Anil's Profile</a>
+>John's Profile</a>
 
-<button (click)="goToProfile()" >Go to Anil's Profile</button>
+<button (click)="goToProfile()" >Go to John's Profile</button>
 ```
 
 **`src/app/pages/home/home.ts`**

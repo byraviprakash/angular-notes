@@ -1,7 +1,5 @@
 # 31. Pass Data from Child to Parent Component
 
-> ⏱️ Video timestamp: [4:59:11](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=17951s)
-
 ## @Output() + EventEmitter
 
 1. In the child: `@Output() selectedUser = new EventEmitter()`.
@@ -11,8 +9,6 @@
 The example has **Select** (show the selected name in the parent) and **Delete** (parent removes the user from its signal array).
 
 ### 💻 Code: Child to parent with @Output
-
-_Source: [branch `pass-data-from-child-to-parent`](https://github.com/anil-sidhu/angular-21/tree/pass-data-from-child-to-parent) of the course repo._
 
 **`src/app/app.html`**
 
@@ -48,7 +44,7 @@ import { Child } from './child/child';
   styleUrl: './app.css'
 })
 export class App {
-  users = signal(['anil', 'peter', 'sam', 'bruce'])
+  users = signal(['john', 'peter', 'sam', 'bruce'])
   newUser = signal('')
   selectUserName = signal('')
 

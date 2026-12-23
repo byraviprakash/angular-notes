@@ -1,17 +1,15 @@
 # 33. To-Do App in Angular with Signals
 
-> ⏱️ Video timestamp: [5:19:22](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=19162s)
-
 ## To-Do app
 
 This section builds the To-Do app again with signals (add a task, list with `@for` / `@empty`, delete with `filter`).
 
-> ℹ️ The course repo has only one To-Do branch (`to-do-with-signals`, "part 1 completed"). Its full code is in section **24. To-Do List with Signals**. Code written in this later part of the video that is not in the repo can't be copied here.
+> ℹ️ The full code is in section **24. To-Do List with Signals**.
 
-### Suggested improvement (not from the video): use the global store pattern
+### Suggested improvement: use the global store pattern
 
 ```ts
-// store/todo-store.ts  (suggested, not from the repo)
+// store/todo-store.ts  (suggested)
 import { Injectable, computed, signal } from '@angular/core';
 
 export interface Task { id: number; title: string; completed: boolean; }

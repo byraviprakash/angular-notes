@@ -1,10 +1,8 @@
 # 01. Introduction and Tooling
 
-> ⏱️ Video timestamp: [0:00](https://www.youtube.com/watch?v=yJdh1_FbtjU&t=0s) (editor and Prettier at [1:40](https://www.youtube.com/watch?v=yJdh1_FbtjU&t=100s))
+## What these notes cover
 
-## What this video covers
-
-This is the first chapter of a larger RxJS course by Alexander (Monsterlessons Academy). It teaches the core of RxJS: **observables, observers, streams**, how to turn any data source into a stream, and how observables differ from promises. Angular is used only as a playground, because Angular ships with RxJS and TypeScript out of the box.
+These notes cover the core of RxJS: **observables, observers, streams**, how to turn any data source into a stream, and how observables differ from promises. Angular is used only as a playground, because Angular ships with RxJS and TypeScript out of the box.
 
 > RxJS = **R**eactive E**x**tensions for **J**ava**S**cript. It is a library for working with values that arrive **over time** (clicks, HTTP responses, timers, WebSocket messages) using one consistent API.
 
@@ -14,7 +12,7 @@ This is the first chapter of a larger RxJS course by Alexander (Monsterlessons A
 |---|---|
 | **VS Code** | Free, cross-platform, great TypeScript support and auto-imports (very handy because every RxJS function must be imported from `'rxjs'`). |
 | **Prettier** | Opinionated formatter. Install the VS Code extension and turn on *Format on Save* so you never think about indentation. |
-| **Angular Language Service** (extension) | *Not in the video, recommended.* Autocomplete and type checking inside templates. |
+| **Angular Language Service** (extension) | Autocomplete and type checking inside templates. |
 
 ### 💻 Suggested VS Code settings (`.vscode/settings.json`)
 

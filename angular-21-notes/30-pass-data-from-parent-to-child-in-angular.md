@@ -1,7 +1,5 @@
 # 30. Pass Data from Parent to Child in Angular
 
-> ⏱️ Video timestamp: [4:47:27](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=17247s)
-
 ## @Input()
 
 1. In the child class: `@Input() userName: string | undefined`.
@@ -11,8 +9,6 @@
 The example adds new users in the parent; each user is rendered by a `Child` component inside `@for`.
 
 ### 💻 Code: Parent to child with @Input
-
-_Source: [branch `pass-data-parent-to-child`](https://github.com/anil-sidhu/angular-21/tree/pass-data-parent-to-child) of the course repo._
 
 **`src/app/app.html`**
 
@@ -42,7 +38,7 @@ import { Child } from './child/child';
   styleUrl: './app.css'
 })
 export class App {
-users=signal(['anil','peter','sam','bruce'])
+users=signal(['john','peter','sam','bruce'])
 newUser=signal('')
 
 addNewUser(){

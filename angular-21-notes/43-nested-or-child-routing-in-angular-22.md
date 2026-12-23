@@ -1,7 +1,5 @@
 # 43. Nested or Child Routing in Angular 22
 
-> ⏱️ Video timestamp: [6:59:19](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=25159s)
-
 ## Child routes
 
 ```ts
@@ -18,8 +16,6 @@
 - `redirectTo` + `pathMatch: 'full'` opens `profile` by default when you visit `/user`.
 
 ### 💻 Code: Nested routes
-
-_Source: [branch `nested-routing`](https://github.com/anil-sidhu/angular-21/tree/nested-routing) of the course repo._
 
 **`src/app/app.html`**
 

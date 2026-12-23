@@ -1,6 +1,6 @@
 # 13. Search-as-you-type: `debounceTime`, `distinctUntilChanged`, `switchMap`
 
-> 📚 Bonus section (not in the video). Commonly used RxJS in Angular 21, part 3 of 8.
+> 📚 Commonly used RxJS in Angular 21, part 3 of 8.
 
 This is the most-asked RxJS interview question and the most common real use of RxJS in Angular apps.
 

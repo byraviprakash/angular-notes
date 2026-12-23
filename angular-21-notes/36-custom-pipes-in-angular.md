@@ -1,7 +1,5 @@
 # 36. Custom Pipes in Angular
 
-> ⏱️ Video timestamp: [5:41:34](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=20494s)
-
 ## Create your own pipe
 
 ```bash
@@ -15,8 +13,6 @@ ng g pipe custom-pipe/currency-convertor
 - Usage: `{{ name() | trimText:5 }}`, `{{ amount() | currencyConvertor:120 | currency:'INR' }}`.
 
 ### 💻 Code: trimText and currencyConvertor pipes
-
-_Source: [commit `a9fd746`](https://github.com/anil-sidhu/angular-21/commit/a9fd746) of the course repo._
 
 **`src/app/app.html`**
 
@@ -47,8 +43,8 @@ import { CurrencyConvertorPipe } from './custom-pipe/currency-convertor-pipe';
   styleUrl: './app.css'
 })
 export class App {
-  title=signal("Code step by step")
-  name=signal("My name is anil sidhu")
+  title=signal("Learn angular by example")
+  name=signal("My name is john doe")
   amount=signal(20)
 
 }
@@ -101,11 +97,9 @@ export class TrimTextPipe implements PipeTransform {
 ```
 
 ### Improved version: trimText with default parameters
-Later the repo got a cleaner version (`custom-pipes` branch): named parameters with default values and it only adds dots when the text is longer than the limit.
+A cleaner version uses named parameters with default values, and it only adds dots when the text is longer than the limit.
 
 ### 💻 Code: TrimPipe with defaults
-
-_Source: [branch `custom-pipes`](https://github.com/anil-sidhu/angular-21/tree/custom-pipes) of the course repo._
 
 **`src/app/app.html`**
 
@@ -129,7 +123,7 @@ import { TrimPipe } from './pipes/trim-pipe';
   styleUrl: './app.css'
 })
 export class App {
-  text = 'Angular Custom Pipe Example Code Step By Step';
+  text = 'Angular Custom Pipe Example Learn Angular By Example';
 }
 ```
 

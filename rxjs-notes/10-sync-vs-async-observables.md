@@ -1,12 +1,10 @@
 # 10. Are Observables Asynchronous?
 
-> ⏱️ Video timestamp: [34:42](https://www.youtube.com/watch?v=yJdh1_FbtjU&t=2082s)
+## The common claim
 
-## What the video says
+Observables are often said to be asynchronous "exactly like promises", with the advice to **always treat them as asynchronous**. The advice is good. The claim is wrong.
 
-The video says observables are asynchronous "exactly like promises", but then admits that some are synchronous, and advises you to **always treat them as asynchronous**. That last piece of advice is good. The first claim is wrong.
-
-## ❗ Correction: observables are synchronous unless the source is asynchronous
+## ❗ Observables are synchronous unless the source is asynchronous
 
 An observable runs its producer **synchronously at the moment you call `subscribe()`**. If the producer emits right away (`of`, `from(array)`, `new Observable` that calls `next` directly, `BehaviorSubject`), the subscriber runs **before the next line of code**. It is only async when the source is async (HTTP, timers, events, promises).
 
@@ -42,7 +40,7 @@ console.log(2);
 // then x     ← after the current code
 ```
 
-(The video's own demo prints `1`, then all the `next`/`complete` logs, then `2`. That's exactly the synchronous behaviour, even though it's described as "asynchronous".)
+(A synchronous source prints `1`, then all the `next`/`complete` logs, then `2`.)
 
 ## The good advice: write code that works either way
 
@@ -66,7 +64,7 @@ user = toSignal(this.user$);                 // Signal<User | undefined>
 
 ## 🧑‍🏫 Senior engineer notes
 
-- The video says there's no `async/await` equivalent for observables. True for multi-value streams; that's the design. For a single value you can `await firstValueFrom(obs$)` (see [section 06](06-observables-vs-promises.md)). In templates, `toSignal()` or the `async` pipe handle the timing for you.
+- There's no `async/await` equivalent for multi-value observables; that's the design. For a single value you can `await firstValueFrom(obs$)` (see [section 06](06-observables-vs-promises.md)). In templates, `toSignal()` or the `async` pipe handle the timing for you.
 - You can force async delivery with schedulers: `of(1).pipe(observeOn(asapScheduler))`. You rarely need this; it's mostly for tests and edge cases.
 - This sync behaviour is why `BehaviorSubject` and `toSignal(..., { requireSync: true })` work: they rely on getting a value synchronously on subscribe.
 

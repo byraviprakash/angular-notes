@@ -1,7 +1,5 @@
 # 48. Signal Forms in Angular 22
 
-> ⏱️ Video timestamp: [7:51:08](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=28268s)
-
 ## Signal Forms basics
 
 1. Keep the form data in a **signal model**: `loginModel = signal({ email: '', password: '' })`.
@@ -13,8 +11,6 @@
 > ⚠️ **Note**: Signal Forms are experimental in Angular 21. See the senior-engineer notes below if `[field]` doesn't work in your project.
 
 ### 💻 Code: Signal form basics
-
-_Source: [branch `signal-form-basics`](https://github.com/anil-sidhu/angular-21/tree/signal-form-basics) of the course repo._
 
 **`src/app/app.html`**
 
@@ -69,7 +65,7 @@ export class App {
 ## 🧑‍🏫 Senior engineer notes
 
 
-- ❗ **Experimental API**: the course uses `import { Field, form } from '@angular/forms/signals'` and `[field]="loginForm.email"`. Because Signal Forms are experimental, the directive name has changed in some releases to **`FormField`** with the **`[formField]`** binding. If `[field]` gives *"Can't bind to 'field'"* in your project, use:
+- ❗ **Experimental API**: the example uses `import { Field, form } from '@angular/forms/signals'` and `[field]="loginForm.email"`. Because Signal Forms are experimental, the directive name has changed in some releases to **`FormField`** with the **`[formField]`** binding. If `[field]` gives *"Can't bind to 'field'"* in your project, use:
 
 ```ts
 import { FormField, form } from '@angular/forms/signals';

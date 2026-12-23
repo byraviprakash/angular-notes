@@ -1,7 +1,5 @@
 # 26. ngFor Directive in Angular
 
-> ⏱️ Video timestamp: [4:18:15](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=15495s)
-
 ## *ngFor
 
 ```html
@@ -15,7 +13,7 @@
 - `trackBy` is optional here (in `@for`, `track` is required).
 - Needs `NgFor` / `CommonModule` in `imports`.
 
-The lesson's code is the `*ngFor` part of the **Directives** example (previous section, `app.html`):
+The code is the `*ngFor` part of the **Directives** example (previous section, `app.html`):
 
 ```html
 <div>

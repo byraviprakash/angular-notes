@@ -1,7 +1,5 @@
 # 44. Lazy Loading with Routing in Angular
 
-> ⏱️ Video timestamp: [7:10:00](https://www.youtube.com/watch?v=t7oFCUmBJO0&t=25800s)
-
 ## Lazy-loaded routes
 
 ```ts
@@ -13,8 +11,6 @@
 - For a group of routes use `loadChildren: () => import('./admin/admin.routes').then(m => m.routes)`.
 
 ### 💻 Code: Lazy-loaded routes
-
-_Source: [branch `lazy-loading`](https://github.com/anil-sidhu/angular-21/tree/lazy-loading) of the course repo._
 
 **`src/app/app.html`**
 
@@ -80,12 +76,10 @@ export class Admin {
 }
 ```
 
-### Extra in the repo: lazy-loading a component without routing
-Branch `dynamic-component-load`: load a component on a button click with a dynamic `import()` and render it into an `<ng-container #container>` using `ViewContainerRef.createComponent()`.
+### Extra: lazy-loading a component without routing
+Load a component on a button click with a dynamic `import()` and render it into an `<ng-container #container>` using `ViewContainerRef.createComponent()`.
 
 ### 💻 Code: Dynamically loaded component
-
-_Source: [branch `dynamic-component-load, reactive-froms`](https://github.com/anil-sidhu/angular-21/tree/dynamic-component-load) of the course repo._
 
 **`src/app/app.html`**
 
